@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+
+# 依赖（本项目为纯静态，一般无需）
+node_modules/
