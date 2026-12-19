@@ -203,6 +203,22 @@ img { max-width: 100%; display: block; }
 .xp-bullets li::marker { color: var(--accent); }
 .xp-bullets strong { color: var(--fg); }
 
+/* Honors & Awards */
+.honors-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.honor-row {
+  display: flex; align-items: flex-start; gap: 16px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px 22px; box-shadow: var(--shadow-sm);
+  transition: transform .2s, box-shadow .2s;
+}
+.honor-row:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.honor-ico {
+  flex-shrink: 0; width: 40px; height: 40px; display: grid; place-items: center;
+  font-size: 20px; background: var(--accent-soft); border-radius: 50%;
+}
+.honor-name { margin: 0 0 3px; font-family: var(--serif); font-size: 18px; color: var(--fg); line-height: 1.35; }
+.honor-sub { margin: 0; font-size: 14px; color: var(--muted); }
+
 /* Contact */
 .contact-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); max-width: 640px; }
 .contact-list li { display: flex; align-items: center; gap: 20px; padding: 16px 4px; border-bottom: 1px solid var(--line); }
