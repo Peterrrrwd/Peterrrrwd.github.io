@@ -204,7 +204,12 @@ img { max-width: 100%; display: block; }
 .xp-bullets strong { color: var(--fg); }
 
 /* Honors & Awards */
-.honors-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.honors-group {
+  font-family: var(--sans); font-size: 13px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; color: var(--accent); margin: 24px 0 12px; padding: 0;
+}
+.honors-group:first-of-type { margin-top: 4px; }
+.honors-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .honor-row {
   display: flex; align-items: flex-start; gap: 16px;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -216,8 +221,14 @@ img { max-width: 100%; display: block; }
   flex-shrink: 0; width: 40px; height: 40px; display: grid; place-items: center;
   font-size: 20px; background: var(--accent-soft); border-radius: 50%;
 }
+.honor-body { flex: 1; }
 .honor-name { margin: 0 0 3px; font-family: var(--serif); font-size: 18px; color: var(--fg); line-height: 1.35; }
-.honor-sub { margin: 0; font-size: 14px; color: var(--muted); }
+.honor-sub { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.55; }
+.honor-date {
+  flex-shrink: 0; align-self: center; font-size: 13px; color: var(--faint);
+  font-variant-numeric: tabular-nums; background: var(--bg); border: 1px solid var(--line);
+  padding: 3px 10px; border-radius: 999px;
+}
 
 /* Contact */
 .contact-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); max-width: 640px; }
@@ -243,6 +254,8 @@ img { max-width: 100%; display: block; }
   .project-grid { grid-template-columns: 1fr; }
   .xp-head { flex-direction: column; gap: 6px; }
   .xp-date { align-self: flex-start; margin-top: 0; }
+  .honor-row { flex-wrap: wrap; }
+  .honor-date { order: -1; margin-left: 56px; }
   .section { padding: 56px 24px; }
   .nav-toggle { display: block; }
   .nav-list {
